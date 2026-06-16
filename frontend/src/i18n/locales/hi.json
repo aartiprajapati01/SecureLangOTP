@@ -1,0 +1,82 @@
+{
+  "nav": { "brand": "SecureLangOTP", "home": "होम", "about": "परिचय", "profile": "प्रोफ़ाइल", "logout": "लॉग आउट" },
+  "auth": {
+    "login": {
+      "title": "वापस स्वागत है",
+      "email": "ईमेल", "password": "पासवर्ड",
+      "submit": "लॉग इन", "submitting": "लॉग इन हो रहा है...",
+      "noAccount": "खाता नहीं है?", "register": "पंजीकरण करें", "error": "लॉगिन विफल"
+    },
+    "register": {
+      "title": "खाता बनाएं",
+      "username": "उपयोगकर्ता नाम", "email": "ईमेल", "password": "पासवर्ड",
+      "mobile": "मोबाइल नंबर", "mobilePlaceholder": "जैसे +919876543210",
+      "submit": "पंजीकरण करें", "submitting": "बनाया जा रहा है...",
+      "hasAccount": "पहले से खाता है?", "login": "लॉग इन", "error": "पंजीकरण विफल"
+    }
+  },
+  "home": {
+    "title": "स्वागत है, {{name}}!",
+    "subtitle": "आप सफलतापूर्वक लॉग इन हैं।",
+    "langSection": "आपकी भाषा प्राथमिकता",
+    "currentLang": "वर्तमान भाषा",
+    "changeTip": "नेवबार में भाषा चयनकर्ता का उपयोग करें।",
+    "securityNote": "🔒 फ्रेंच के लिए ईमेल OTP • अन्य के लिए मोबाइल OTP",
+    "accountInfo": "खाता जानकारी",
+    "email": "ईमेल", "mobile": "मोबाइल", "language": "भाषा"
+  },
+  "about": {
+    "title": "SecureLangOTP के बारे में",
+    "subtitle": "OTP सत्यापन के साथ सुरक्षित बहुभाषी प्रमाणीकरण",
+    "languagesTitle": "समर्थित भाषाएं और OTP प्रकार",
+    "featuresTitle": "मुख्य विशेषताएं",
+    "howTitle": "यह कैसे काम करता है",
+    "otp": { "email": "ईमेल OTP", "mobile": "मोबाइल OTP" },
+    "features": {
+      "jwt": "JWT-आधारित सुरक्षित प्रमाणीकरण",
+      "i18n": "लाइव स्विचिंग के साथ 6 भाषाओं का समर्थन",
+      "mobileOtp": "अधिकांश भाषा स्विच के लिए मोबाइल OTP",
+      "emailOtp": "केवल फ्रेंच के लिए ईमेल OTP",
+      "secure": "bcrypt के साथ एन्क्रिप्टेड पासवर्ड",
+      "fast": "तेज़, रिस्पॉन्सिव React फ्रंटएंड"
+    },
+    "steps": {
+      "register": { "title": "पंजीकरण करें", "desc": "अपने ईमेल, मोबाइल नंबर और पासवर्ड से खाता बनाएं।" },
+      "login": { "title": "लॉग इन करें", "desc": "अपनी साख के साथ सुरक्षित रूप से साइन इन करें।" },
+      "switch": { "title": "भाषा चुनें", "desc": "नेवबार में स्विचर से अपनी पसंदीदा भाषा चुनें।" },
+      "verify": { "title": "OTP सत्यापन", "desc": "स्विच की पुष्टि के लिए ईमेल (फ्रेंच) या मोबाइल (अन्य) पर भेजे OTP से सत्यापित करें।" }
+    }
+  },
+  "profile": {
+    "subtitle": "आपका खाता प्रोफ़ाइल और भाषा प्राथमिकताएं",
+    "accountDetails": "खाता विवरण",
+    "username": "उपयोगकर्ता नाम",
+    "email": "ईमेल पता",
+    "mobile": "मोबाइल नंबर",
+    "languagePref": "भाषा प्राथमिकता",
+    "allLanguages": "सभी उपलब्ध भाषाएं",
+    "emailVerified": "ईमेल OTP से सत्यापित",
+    "mobileVerified": "मोबाइल OTP से सत्यापित"
+  },
+  "language": {
+    "switcherLabel": "भाषा",
+    "otp": {
+      "title": "भाषा बदलने के लिए सत्यापन करें",
+      "descriptionEmail": "{{language}} पर स्विच करने के लिए ईमेल पर OTP भेजा जाएगा।",
+      "descriptionMobile": "{{language}} पर स्विच करने के लिए मोबाइल पर OTP भेजा जाएगा।",
+      "sendOtp": "OTP भेजें", "sending": "भेजा जा रहा है...",
+      "otpLabel": "OTP दर्ज करें", "otpPlaceholder": "6 अंकों का कोड",
+      "verify": "सत्यापित करें और बदलें", "verifying": "सत्यापित हो रहा है...",
+      "cancel": "रद्द करें",
+      "errorSend": "OTP भेजने में विफल। पुनः प्रयास करें।",
+      "errorVerify": "अमान्य या समाप्त OTP।",
+      "devMode": "Dev OTP: {{code}}",
+      "expiry": "समाप्त होता है",
+      "resend": "OTP फिर से भेजें"
+    },
+    "names": {
+      "en": "English", "es": "Español", "hi": "हिन्दी",
+      "pt": "Português", "zh": "中文", "fr": "Français"
+    }
+  }
+}

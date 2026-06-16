@@ -1,0 +1,82 @@
+{
+  "nav": { "brand": "SecureLangOTP", "home": "Inicio", "about": "Acerca de", "profile": "Perfil", "logout": "Cerrar sesión" },
+  "auth": {
+    "login": {
+      "title": "Bienvenido de nuevo",
+      "email": "Correo", "password": "Contraseña",
+      "submit": "Iniciar sesión", "submitting": "Iniciando...",
+      "noAccount": "¿Sin cuenta?", "register": "Registrarse", "error": "Error al iniciar sesión"
+    },
+    "register": {
+      "title": "Crear cuenta",
+      "username": "Usuario", "email": "Correo", "password": "Contraseña",
+      "mobile": "Número de móvil", "mobilePlaceholder": "ej. +919876543210",
+      "submit": "Registrarse", "submitting": "Creando...",
+      "hasAccount": "¿Ya tienes cuenta?", "login": "Iniciar sesión", "error": "Error en registro"
+    }
+  },
+  "home": {
+    "title": "¡Bienvenido, {{name}}!",
+    "subtitle": "Has iniciado sesión correctamente.",
+    "langSection": "Tu idioma preferido",
+    "currentLang": "Idioma actual",
+    "changeTip": "Usa el selector de idioma en la barra de navegación.",
+    "securityNote": "🔒 Francés requiere OTP por email • Otros requieren OTP por móvil",
+    "accountInfo": "Información de cuenta",
+    "email": "Correo", "mobile": "Móvil", "language": "Idioma"
+  },
+  "about": {
+    "title": "Acerca de SecureLangOTP",
+    "subtitle": "Autenticación multilingüe segura con verificación OTP",
+    "languagesTitle": "Idiomas soportados y tipo de OTP",
+    "featuresTitle": "Características principales",
+    "howTitle": "Cómo funciona",
+    "otp": { "email": "OTP por email", "mobile": "OTP por móvil" },
+    "features": {
+      "jwt": "Autenticación segura basada en JWT",
+      "i18n": "Soporte de 6 idiomas con cambio en vivo",
+      "mobileOtp": "OTP por móvil para la mayoría de cambios",
+      "emailOtp": "OTP por email exclusivamente para francés",
+      "secure": "Contraseñas cifradas con bcrypt",
+      "fast": "Frontend React rápido y responsivo"
+    },
+    "steps": {
+      "register": { "title": "Registrarse", "desc": "Crea una cuenta con tu correo, número de móvil y contraseña." },
+      "login": { "title": "Iniciar sesión", "desc": "Inicia sesión de forma segura con tus credenciales." },
+      "switch": { "title": "Elegir idioma", "desc": "Selecciona tu idioma preferido desde el selector en la barra de navegación." },
+      "verify": { "title": "Verificación OTP", "desc": "Verifica con el OTP enviado a tu email (francés) o móvil (otros) para confirmar el cambio." }
+    }
+  },
+  "profile": {
+    "subtitle": "Tu perfil de cuenta y preferencias de idioma",
+    "accountDetails": "Detalles de la cuenta",
+    "username": "Usuario",
+    "email": "Correo electrónico",
+    "mobile": "Número de móvil",
+    "languagePref": "Preferencia de idioma",
+    "allLanguages": "Todos los idiomas disponibles",
+    "emailVerified": "Verificado con OTP por email",
+    "mobileVerified": "Verificado con OTP por móvil"
+  },
+  "language": {
+    "switcherLabel": "Idioma",
+    "otp": {
+      "title": "Verificar para cambiar idioma",
+      "descriptionEmail": "Se enviará un OTP a tu email para cambiar a {{language}}.",
+      "descriptionMobile": "Se enviará un OTP a tu móvil para cambiar a {{language}}.",
+      "sendOtp": "Enviar OTP", "sending": "Enviando...",
+      "otpLabel": "Ingresar OTP", "otpPlaceholder": "Código de 6 dígitos",
+      "verify": "Verificar y cambiar", "verifying": "Verificando...",
+      "cancel": "Cancelar",
+      "errorSend": "Error al enviar OTP. Inténtalo de nuevo.",
+      "errorVerify": "OTP inválido o expirado.",
+      "devMode": "OTP dev: {{code}}",
+      "expiry": "Expira en",
+      "resend": "Reenviar OTP"
+    },
+    "names": {
+      "en": "English", "es": "Español", "hi": "हिन्दी",
+      "pt": "Português", "zh": "中文", "fr": "Français"
+    }
+  }
+}

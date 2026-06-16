@@ -1,0 +1,82 @@
+{
+  "nav": { "brand": "SecureLangOTP", "home": "主页", "about": "关于", "profile": "个人资料", "logout": "退出登录" },
+  "auth": {
+    "login": {
+      "title": "欢迎回来",
+      "email": "电子邮件", "password": "密码",
+      "submit": "登录", "submitting": "登录中...",
+      "noAccount": "没有账户？", "register": "注册", "error": "登录失败"
+    },
+    "register": {
+      "title": "创建账户",
+      "username": "用户名", "email": "电子邮件", "password": "密码",
+      "mobile": "手机号码", "mobilePlaceholder": "例如 +919876543210",
+      "submit": "注册", "submitting": "创建中...",
+      "hasAccount": "已有账户？", "login": "登录", "error": "注册失败"
+    }
+  },
+  "home": {
+    "title": "欢迎，{{name}}！",
+    "subtitle": "您已成功登录。",
+    "langSection": "您的语言偏好",
+    "currentLang": "当前语言",
+    "changeTip": "使用导航栏中的语言切换器更改语言。",
+    "securityNote": "🔒 法语需要邮箱OTP • 其他语言需要手机OTP",
+    "accountInfo": "账户信息",
+    "email": "电子邮件", "mobile": "手机", "language": "语言"
+  },
+  "about": {
+    "title": "关于 SecureLangOTP",
+    "subtitle": "通过OTP验证实现安全的多语言身份认证",
+    "languagesTitle": "支持的语言与OTP类型",
+    "featuresTitle": "主要功能",
+    "howTitle": "如何使用",
+    "otp": { "email": "邮箱OTP", "mobile": "手机OTP" },
+    "features": {
+      "jwt": "基于JWT的安全身份认证",
+      "i18n": "支持6种语言实时切换",
+      "mobileOtp": "大多数语言切换使用手机OTP",
+      "emailOtp": "法语切换专用邮箱OTP",
+      "secure": "使用bcrypt加密密码",
+      "fast": "快速响应的React前端"
+    },
+    "steps": {
+      "register": { "title": "注册", "desc": "使用您的邮箱、手机号码和密码创建账户。" },
+      "login": { "title": "登录", "desc": "使用您的凭据安全登录。" },
+      "switch": { "title": "选择语言", "desc": "从导航栏的切换器中选择您的首选语言。" },
+      "verify": { "title": "OTP验证", "desc": "通过发送到您邮箱（法语）或手机（其他）的OTP验证，确认语言切换。" }
+    }
+  },
+  "profile": {
+    "subtitle": "您的账户资料和语言偏好",
+    "accountDetails": "账户详情",
+    "username": "用户名",
+    "email": "电子邮件地址",
+    "mobile": "手机号码",
+    "languagePref": "语言偏好",
+    "allLanguages": "所有可用语言",
+    "emailVerified": "已通过邮箱OTP验证",
+    "mobileVerified": "已通过手机OTP验证"
+  },
+  "language": {
+    "switcherLabel": "语言",
+    "otp": {
+      "title": "切换语言需要验证",
+      "descriptionEmail": "切换到{{language}}将向您的邮箱发送OTP。",
+      "descriptionMobile": "切换到{{language}}将向您的手机发送OTP。",
+      "sendOtp": "发送OTP", "sending": "发送中...",
+      "otpLabel": "输入OTP", "otpPlaceholder": "6位验证码",
+      "verify": "验证并切换", "verifying": "验证中...",
+      "cancel": "取消",
+      "errorSend": "发送OTP失败，请重试。",
+      "errorVerify": "OTP无效或已过期。",
+      "devMode": "开发OTP: {{code}}",
+      "expiry": "过期时间",
+      "resend": "重新发送OTP"
+    },
+    "names": {
+      "en": "English", "es": "Español", "hi": "हिन्दी",
+      "pt": "Português", "zh": "中文", "fr": "Français"
+    }
+  }
+}
